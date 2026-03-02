@@ -1,0 +1,56 @@
+# ============================================================
+# Danh sách từ khóa spam tiếng Việt
+# Mỗi dòng là 1 keyword (không phân biệt hoa thường)
+# Dòng bắt đầu bằng # là comment, bị bỏ qua
+# ============================================================
+
+# --- Mồi nhử click / hành động khẩn cấp ---
+click vào đây
+bấm vào đây
+đăng ký ngay
+đăng ký ngay hôm nay
+nhấn vào link
+xem ngay
+tải ngay
+
+# --- Giải thưởng / quà tặng giả mạo ---
+trúng thưởng
+bốc thăm trúng thưởng
+nhận quà
+nhận thưởng
+quà tặng miễn phí
+iphone miễn phí
+xe hơi miễn phí
+phần thưởng hấp dẫn
+bạn là người may mắn
+
+# --- Thu nhập / kiếm tiền ---
+kiếm tiền nhanh
+kiếm tiền online
+thu nhập khủng
+thu nhập thụ động
+không cần vốn
+làm giàu nhanh
+triệu phú
+
+# --- Bán hàng / quảng cáo ---
+giảm giá sốc
+ưu đãi đặc biệt
+giá cực sốc
+hàng độc quyền
+số lượng có hạn
+mua ngay kẻo hết
+flash sale
+
+# --- Tài chính / vay mượn ---
+vay tiền nhanh
+cho vay không lãi
+vay không cần thế chấp
+đầu tư sinh lời
+
+# --- Liên kết rút gọn phổ biến được dùng spam ---
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly

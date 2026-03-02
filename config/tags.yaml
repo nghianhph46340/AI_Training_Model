@@ -1,0 +1,65 @@
+# ============================================================
+# Danh sách tag hợp lệ cho hệ thống
+# id:          Mã tag (dùng trong code và API)
+# description: Mô tả khi nào dùng tag này
+# examples:    Ví dụ câu/từ khoá gợi ý tag này
+# ============================================================
+
+tags:
+  - id: bug
+    label: "Lỗi / Bug"
+    description: "Báo cáo lỗi, sự cố kỹ thuật, crash, tính năng không hoạt động"
+    examples:
+      - "app bị lỗi"
+      - "không đăng nhập được"
+      - "crash khi mở"
+      - "màn hình trắng"
+      - "lỗi 500"
+      - "không tải được"
+
+  - id: feature_request
+    label: "Yêu cầu tính năng"
+    description: "Đề xuất tính năng mới hoặc cải tiến tính năng hiện có"
+    examples:
+      - "muốn thêm chức năng"
+      - "có thể tích hợp thêm"
+      - "đề xuất cải thiện"
+      - "nên có tính năng"
+
+  - id: billing
+    label: "Thanh toán / Billing"
+    description: "Vấn đề liên quan đến thanh toán, hóa đơn, hoàn tiền, nâng cấp gói"
+    examples:
+      - "bị trừ tiền nhầm"
+      - "muốn hoàn tiền"
+      - "không thanh toán được"
+      - "nâng cấp gói"
+      - "hóa đơn sai"
+
+  - id: account
+    label: "Tài khoản"
+    description: "Vấn đề liên quan đến tài khoản: đăng nhập, đăng ký, mật khẩu, xác thực"
+    examples:
+      - "quên mật khẩu"
+      - "không đăng nhập được"
+      - "tài khoản bị khóa"
+      - "không nhận được email xác thực"
+
+  - id: urgent
+    label: "Khẩn cấp"
+    description: "Vấn đề cần xử lý ngay, ảnh hưởng nghiêm trọng đến người dùng"
+    examples:
+      - "không truy cập được toàn bộ"
+      - "mất dữ liệu"
+      - "bị hack"
+      - "hệ thống ngừng hoạt động"
+
+  - id: general
+    label: "Câu hỏi chung"
+    description: "Câu hỏi thông thường, phản hồi chung, không thuộc nhóm nào cụ thể"
+    examples:
+      - "làm sao để"
+      - "hỏi về"
+      - "tôi muốn biết"
+      - "cảm ơn"
+      - "góp ý"

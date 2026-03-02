@@ -1,0 +1,54 @@
+#git remote set-url origin git@github.com-nghia:nghianhph46340/AI_Training_Model.git
+
+# ============================================================
+# spam-filter-poc — .gitignore
+# ============================================================
+
+# Secrets — NEVER commit these!
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data raw (không commit data thô, chỉ commit labeled data nếu cần)
+data/raw/
+data/processed/
+data/logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model weights (nếu sau này download model về)
+models/
+*.bin
+*.pt
+*.safetensors

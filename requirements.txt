@@ -1,0 +1,37 @@
+# ============================================================
+# spam-filter-poc — requirements.txt
+# NixOS: cài bằng lệnh: pip install -r requirements.txt --prefer-binary
+# ============================================================
+
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# --- HTTP Client ---
+httpx
+requests
+
+# --- LLM Integration (AI Core) ---
+google-genai            # Gemini API — REST-based, không cần grpc
+openai                  # GPT API — optional, dùng thay Gemini nếu muốn
+
+# --- Vietnamese NLP (AI Preprocessing) ---
+underthesea             # Tách từ tiếng Việt (word segmentation cho PhoBERT giai đoạn 2)
+langdetect              # Phát hiện ngôn ngữ (vi/en/unknown)
+
+# --- Configuration & Environment ---
+python-dotenv
+pyyaml
+
+# --- Utilities ---
+loguru                  # Logger đẹp, hỗ trợ JSON format
+schedule                # Scheduler đơn giản cho batch mode
+tqdm                    # Progress bar
+
+# --- Testing ---
+pytest
+
+# --- Data Handling (giai đoạn 2 — cài riêng khi cần) ---
+# pip install pandas --prefer-binary

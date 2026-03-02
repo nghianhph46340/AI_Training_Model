@@ -1,0 +1,41 @@
+app:
+  name: "spam-filter-poc"
+  version: "1.0.0"
+  description: "AI-powered spam filter and auto-tagger for submissions"
+
+# ── Spam Filter Configuration ──────────────────────────────
+spam_filter:
+  # Rule-based: bao nhiêu rule match → spam chắc chắn (bỏ qua LLM)
+  rule_spam_threshold: 3
+  # LLM: score > này → spam
+  llm_spam_threshold: 0.85
+  # Zone này cần human review (score nằm giữa)
+  uncertain_zone_min: 0.40
+  uncertain_zone_max: 0.60
+  # LLM model dùng cho filter
+  llm_model: "gemini-1.5-flash"
+
+# ── Tagging Configuration ───────────────────────────────────
+tagging:
+  llm_model: "gemini-1.5-flash"
+  max_tags: 3
+  min_confidence: 0.70
+
+# ── Ingestion / Scheduler ───────────────────────────────────
+scheduler:
+  enabled: true
+  interval_minutes: 5
+  batch_size: 50
+
+# ── API Server ──────────────────────────────────────────────
+server:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true   # Tắt reload khi production
+
+# ── Logging ─────────────────────────────────────────────────
+logging:
+  level: "INFO"          # DEBUG | INFO | WARNING | ERROR
+  format: "json"         # json | text
+  audit_log_path: "data/logs/audit.jsonl"
+  error_log_path: "data/logs/errors.jsonl"
